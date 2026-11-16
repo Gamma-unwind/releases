@@ -1,28 +1,28 @@
 {
- "version": "0.8.9",
- "schema": "12",
- "released_at": "2026-10-25T19:27:44+05:30",
+ "version": "0.9.1",
+ "schema": "14",
+ "released_at": "2026-11-16T17:07:21+05:30",
  "min_python": "3.13",
  "assets": {
   "linux": {
-   "url": "https://github.com/Gamma-unwind/releases/releases/download/v0.8.9/GAMMA-UNWIND-client-0.8.9-linux.zip",
-   "sha256": "34a90c780609d8a214c0f7fafd6c397b8c1787db6eb5aef3970a3c78959d9adb",
-   "bytes": 1760398
+   "url": "https://github.com/Gamma-unwind/releases/releases/download/v0.9.1/GAMMA-UNWIND-client-0.9.1-linux.zip",
+   "sha256": "1d3492575fafb5c441e57d260fd35d4e685ecf1237bf65119ff38f4a8afa2987",
+   "bytes": 2366521
   },
   "macos-arm64": {
-   "url": "https://github.com/Gamma-unwind/releases/releases/download/v0.8.9/GAMMA-UNWIND-client-0.8.9-macos-arm64.zip",
-   "sha256": "4896dac1a5b8fa32d49c757799ef26f96c015f8b8190bfb28c21b932a2acf84c",
-   "bytes": 98395110
+   "url": "https://github.com/Gamma-unwind/releases/releases/download/v0.9.1/GAMMA-UNWIND-client-0.9.1-macos-arm64.zip",
+   "sha256": "16ca6c32015e2bfa4eb80e3c13b40ce7cf5afd9dc17a70cfc01a623ea819dbff",
+   "bytes": 99001592
   },
   "macos-x86_64": {
-   "url": "https://github.com/Gamma-unwind/releases/releases/download/v0.8.9/GAMMA-UNWIND-client-0.8.9-macos-x86_64.zip",
-   "sha256": "9d17caec91a5953c55f21c5c1226ba398faadb77c35e2cd237d6c3646547412a",
-   "bytes": 104731300
+   "url": "https://github.com/Gamma-unwind/releases/releases/download/v0.9.1/GAMMA-UNWIND-client-0.9.1-macos-x86_64.zip",
+   "sha256": "16f282d462e6f5f0710715c865e882d84fd9f62f2da390cb86a042f1be917203",
+   "bytes": 105337835
   },
   "win64": {
-   "url": "https://github.com/Gamma-unwind/releases/releases/download/v0.8.9/GAMMA-UNWIND-client-0.8.9-win64.zip",
-   "sha256": "6a9311155d74bfbfc424d94a577e60b19713f258d37154134386410a1cd46fa4",
-   "bytes": 69685509
+   "url": "https://github.com/Gamma-unwind/releases/releases/download/v0.9.1/GAMMA-UNWIND-client-0.9.1-win64.zip",
+   "sha256": "7902eea5c6ee7159b133716c6f60b85cde2da0a382126083ddb6f6e89f4d3778",
+   "bytes": 70291390
   }
  }
 }
